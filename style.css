@@ -1,0 +1,723 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+input,
+button {
+  border: none;
+  background: none;
+  outline: none;
+}
+
+textarea {
+  background: none;
+  border: none;
+  outline: none;
+}
+
+select {
+  border: none;
+  background: none;
+  outline: none;
+}
+.container {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url(bg-img);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  background-attachment: fixed;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 15px;
+}
+
+header .icons i {
+  background-color: #fff;
+  padding: 10px;
+  width: 38px;
+  border-radius: 50%;
+  transition: 0.4s ease;
+}
+
+header span {
+  color: #8f8a8a;
+}
+
+header .icons i:hover {
+  background-color: #e74981;
+  color: #fff;
+  cursor: pointer;
+}
+
+.navbar {
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  width: 70%;
+  height: 100px;
+  margin: auto;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar ul li {
+  font-weight: bold;
+  margin-left: 20px;
+  cursor: pointer;
+  transition: 0.4s ease-in;
+}
+
+.navbar ul li:hover {
+  color: #e74981;
+}
+
+.navbar button {
+  background-color: #e74981;
+  padding: 10px 25px;
+  color: #fff;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: 0.3s ease-in;
+}
+
+.navbar button:hover {
+  color: #000;
+}
+
+.container .contnt {
+  position: relative;
+  top: 130px;
+  margin-left: 220px;
+}
+
+.container .contnt h1 {
+  font-size: 60px;
+}
+
+.container .contnt p {
+  color: #626262;
+  font-weight: bolder;
+  font-size: 17px;
+}
+
+.b1 {
+  background-color: #e74981;
+  padding: 20px;
+  border-radius: 10px;
+  color: #fff;
+  margin-top: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.b2 {
+  background-color: #91c235;
+  padding: 20px 30px;
+  font-weight: bold;
+  border-radius: 10px;
+  color: #fff;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.4s ease-in;
+}
+
+.b2:hover {
+  background: none;
+  border: 1px solid #91c235;
+  color: #91c235;
+}
+
+.cards {
+  display: flex;
+}
+
+.cards .card1 {
+  background-color: #fff;
+  position: relative;
+  bottom: 90px;
+  padding: 50px;
+  box-shadow: 2.142px 2.142px 20px 0px rgba(157, 157, 157, 0.5);
+  width: 20%;
+  margin: auto;
+  display: flex;
+}
+
+
+
+.about {
+  display: flex;
+  padding: 200px;
+  gap: 100px;
+  background-color: #f8f9fa;
+}
+
+.about .left-side img {
+  width: 500px;
+}
+
+.about .right-side h5 {
+  color: #e74981;
+  font-size: large;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.about .right-side p {
+  color: #7c7a7a;
+  font-weight: bold;
+  line-height: 30px;
+}
+
+.about .about-icons .one {
+  display: flex;
+  gap: 30px;
+  margin-top: 6px;
+}
+
+.about .about-icons .one h4 {
+  margin-top: 8px;
+}
+
+.appointment-sec {
+  text-align: center;
+  margin-top: 70px;
+}
+
+h5 {
+  font-size: 20px;
+  color: #e74981;
+}
+
+.appointment-sec form {
+  margin-top: 30px;
+}
+
+.appointment-sec form input,
+select,
+textarea {
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 300px;
+  margin-left: 20px;
+}
+
+.appointment-sec form textarea {
+  border: 1px solid #ddd;
+  position: relative;
+  top: 30px;
+  padding: 17px;
+}
+
+.appointment-sec form button {
+  background-color: #91c235;
+  width: 250px;
+}
+
+.testimonial-sec {
+  text-align: center;
+  margin-top: 100px;
+  background-color: #f8f9fa;
+  padding-top: 20px;
+}
+
+.testimonial .one-1 img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 10px solid #fff;
+  position: relative;
+  top: 150px;
+}
+
+.testimonial {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+}
+
+.testimonial .testimonial1 {
+  margin-top: 50px;
+  background-color: #fff;
+  width: 300px;
+  height: 300px;
+  padding-top: 130px;
+}
+
+.icons-tes i {
+  background-color: #e74981;
+  color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  width: 40px;
+}
+
+.testimonial1 {
+  transition: 0.3s ease;
+}
+
+.testimonial1:hover {
+  background-color: #91c235;
+  color: #fff !important;
+}
+
+.tes-read {
+  text-align: center;
+  background-image: url("bg-3");
+  padding: 100px;
+  background-attachment: fixed;
+  margin-top: 100px;
+}
+
+.cards-r {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.cards-r .card-r1 {
+  background-color: #fff;
+  width: 400px;
+  padding: 20px;
+}
+
+.cards-r .card-r1 img {
+  width: 100px;
+  border-radius: 50%;
+  height: 100px;
+}
+
+.cards-r .card-r1 {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-r .card-r1 .title {
+  display: flex;
+}
+
+.pricing {
+  text-align: center;
+  margin-top: 50px;
+  background-color: #f5eeee;
+  padding: 100px;
+}
+
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.pricing-cards span {
+  color: #cbc6c6;
+}
+
+.pricing-card1 {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  gap: 10px;
+  background-color: #fff;
+  padding-bottom: 20px;
+  border-radius: 20px;
+}
+
+.pricing-card1 h4,
+h1 {
+  color: #e74981;
+}
+
+.pricing-card1 img {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.pricing-card1 .div1 {
+  background-color: #ddd;
+  margin: 40px;
+  padding: 20px;
+  font-weight: bold;
+}
+
+.blogs {
+  margin-top: 70px;
+  background-color: #f5eeee;
+  text-align: center;
+}
+
+.blog-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 50px;
+}
+
+.blog-card1 {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  background-color: #fff;
+  gap: 15px;
+}
+
+.blog-card1 .title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top: 10px;
+}
+
+.blog-card1 h4 {
+  cursor: pointer;
+  transition: 0.4s ease-in;
+}
+
+.blog-card1 h4:hover {
+  color: #e74981;
+}
+
+.fotter {
+  display: flex;
+  margin-top: 200px;
+  background-color: #ddd;
+  padding: 100px;
+  gap: 100px;
+}
+
+.f-section2 p:hover,.f-section3 p:hover,.f-section4 p:hover {
+  color: #e74981;
+  cursor: pointer;
+}
+
+.f-section1 {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;  
+}
+
+.f-section1 .icons i {
+  background-color: #e74981;
+  padding: 10px;
+  border-radius: 10px;
+  width: 40px;
+}
+
+.fotter .f-section4 .title {
+  display: flex;
+}
+
+.b-fotter {
+  background-color: #000;
+  color: #fff;
+  padding: 90px;
+  text-align: center;
+}
+
+
+ /* @media screen and (max-width:400px) {
+  * {
+    flex-direction: column;
+  }
+  header {
+    display: none;
+  }
+
+  .navbar {
+    height: 250px;
+  }
+
+
+  .container .contnt {
+    text-align: left;
+    position: relative;
+    right: 200px;
+    bottom: 300px;
+  }
+
+  .container .contnt p{
+    font-size: 10px;
+  }
+
+
+
+  .container .contnt h1 {
+    font-size: 17px;
+  }
+
+  .container .contnt .b1,.b2 {
+    font-size: 10px;
+    flex-direction: row !important;
+  }
+
+  .cards .card1 {
+    width: 300px;
+    height: 400px;
+    margin-top: 200px;
+  }
+
+  .about .left-side {
+    display: none;
+  }
+
+  .about .right-side h5 {
+    font-size: 20px;
+    width: 30000%;
+  }
+
+  .tes-read {
+    background: none;
+  }
+
+  .tes-read .cards-r .card-r1 {
+    margin-bottom: 30px;
+    background-color: #ddd;
+  }
+
+  .about .right-side p{
+    font-size: 15px;
+    line-height: 20px;
+    width: 250px;
+  }
+
+  .about-icons {
+    font-size: 15x;
+    width: 20px;
+  }
+
+  .about .right-side h1 {
+    font-size: 20px;
+    width: 200px;
+    line-height: 30px;
+  }
+
+  .about .right-side {
+    position: relative;
+    right: 100px;
+  }
+
+  .about .right-side h5 {
+    font-size: 15px;
+    width: 100px;
+    line-height: 15px;
+  }
+
+  .appointment-sec form input,select,textarea {
+    margin-bottom: 20px;
+  }
+} */
+
+
+@media screen and (max-width: 768px) {
+  /* General adjustments for tablets and small screens */
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 15px;
+    margin: 10px 0;
+  }
+
+  .container .contnt {
+    margin: 20px;
+    top: 100px;
+  }
+
+  .container .contnt h1 {
+    font-size: 35px;
+  }
+
+  .container .contnt p {
+    font-size: 14px;
+  }
+
+  .b1, .b2 {
+    padding: 15px 20px;
+    font-size: 14px;
+  }
+
+  .cards {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about .left-side img {
+    width: 100%;
+    height: auto;
+  }
+
+  .about .right-side h5 {
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+
+  .about .right-side p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .appointment-sec form input,
+  .appointment-sec form select,
+  .appointment-sec form textarea {
+    width: 100%;
+    margin-left: 0;
+    margin-bottom: 15px;
+  }
+
+  .testimonial {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .testimonial .testimonial1 {
+    width: 90%;
+    padding-top: 100px;
+  }
+
+  .cards-r {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .pricing-cards {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .blog-cards {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .fotter {
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px 20px;
+  }
+
+  .b-fotter {
+    padding: 50px 20px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  header {
+    display: none;
+  }
+
+  .container .contnt {
+    margin: 20px;
+    top: 50px;
+    text-align: center;
+  }
+
+  .container .contnt h1 {
+    font-size: 20px;
+  }
+
+  .container .contnt p {
+    font-size: 12px;
+  }
+
+  .b1, .b2 {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+
+  .tes-read {
+    background: none;
+  }
+
+  .tes-read .cards-r .card-r1 {
+    background-color: #ddd;
+  }
+  .cards .card1 {
+    width: 90%;
+    padding: 30px;
+    bottom: 50px;
+  }
+
+  .about .left-side {
+    display: none;
+  }
+
+  .about .right-side {
+    right: 0;
+    text-align: center;
+  }
+
+  .about .right-side h5,
+  .about .right-side h1,
+  .about .right-side p {
+    width: 100%;
+  }
+
+  .appointment-sec form input,
+  .appointment-sec form select,
+  .appointment-sec form textarea {
+    width: 100%;
+    margin: 10px 0;
+  }
+  .cards-r {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .pricing-cards,
+  .blog-cards {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .fotter {
+    flex-direction: column;
+    padding: 30px 10px;
+    gap: 20px;
+  }
+
+  .b-fotter {
+    padding: 30px 10px;
+  }
+}
+
+
+
+
+
+
+
+
